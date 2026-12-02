@@ -1,42 +1,20 @@
 papers:
-  - title: "Which Way Does the Bias Go? Implied Objectives of Reward-Dependent Sampling in RLVR"
-    authors: <b>Xiangyu Zhang</b>
-    venue: Accepted at AAAI 2027
-    selected: y
-
-  - title: "TRACE: Transparent Reasoning through Aligned Concept Explanations in Clinical Reinforcement Learning"
-    authors: <b>Xiangyu Zhang</b>, Rui Miao, Zhengling Qi, Yanxun Xu
-    venue: Submitted to ICLR 2027
-    selected: y
-
   - title: "POLAR: A Pessimistic Model-based Policy Learning Algorithm for Dynamic Treatment Regimes"
-    authors: Ruijia Zhang, <b>Xiangyu Zhang</b>, Zhengling Qi, Yue Wu, Yanxun Xu
-    venue: Accepted by the Journal of the American Statistical Association, 2026
-    paper_pdf: https://arxiv.org/abs/2506.20406
+    authors: Ruijia Zhang, Zhengling Qi, Yue Wu, <b>Xiangyu Zhang</b>, Yanxun Xu
+    venue: Under review, JASA
+    paper_pdf: https://arxiv.org/abs/2506.20406 
     selected: y
 
-  - title: "Impact of Acute and Chronic Dysglycemia on Oxygen Dissociation and Pulse Oximeter Accuracy"
-    authors: Yashodha Narayanan, <b>Xiangyu Zhang</b>, Henri Wathieu, Mayssam El Najjar, Peter H. Dziedzic, Jose I. Suarez, Li Yan, Theodore J. Iwashyna, Gregory Kinney, Tianshi Wu, Yanxun Xu, Ashraf Fawzy
-    venue: Manuscript in preparation, 2026
-
-  - title: "Precision Real-World Evaluation of Pulse Oximeters using High-Frequency Telemetry Data and Arterial Waveform Analysis"
-    authors: Ashraf Fawzy, Chad H. Hochberg, Ivor Clinton, Dapeng Yao, <b>Xiangyu Zhang</b>, Li Yan, Peter H. Dziedzic, Jose I. Suarez, Brian T. Garibaldi, Theodore J. Iwashyna, Yanxun Xu
-    venue: Under review at Critical Care Medicine, 2026
-
-  - title: "Multisystem Physiological Adaptations Caused from Spaceflight: A Variational Bayesian CCA Approach"
-    authors: <b>Xiangyu Zhang</b>, Sunny Narayanan, Brian Caffo, Mark Shelhamer
-    venue: Oral presentation at ASGSR 2025
-    website: https://asgsr.org/asgsr-2025-phoenix/
 
   - title: "Enhancing Molecular Design through Graph-based Topological Reinforcement Learning"
-    authors: <b>Xiangyu Zhang</b>
-    venue: Poster at MOML 2024
+    authors:  <b>Xiangyu Zhang</b>
+    venue: MOML 2024
     paper_pdf: https://arxiv.org/abs/2411.14726
     poster: https://github.com/Papillon-Xiang/Graph-Topology-based-RL/blob/main/MOML_poster.pdf
-    selected: n
-
+    selected: y
+  
   - title: "Music Emotion Prediction Using Recurrent Neural Networks"
     authors: Xinyu Chang, <b>Xiangyu Zhang</b>, Haoruo Zhang, Yulu Ran
     venue: "arXiv preprint 2024"
     paper_pdf: "https://arxiv.org/abs/2405.06747"
-    selected: n
+    selected: y
