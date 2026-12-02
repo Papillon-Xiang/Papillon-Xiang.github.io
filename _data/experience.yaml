@@ -1,37 +1,46 @@
 experiences:
+  - place: TRACE
+    time: Mar. 2026 – present
+    title: Explaining clinical reinforcement learning policies
+    subtitle: I trained an explainer to describe clinical decisions using concepts shared by two policies. Across three benchmarks, I tested whether those explanations revealed the hidden action and how they changed when I intervened on a concept.
+    category: work
 
-# - place: "NT Parameter Lab"
-#   time: "Jul. 2024 - Feb. 2025"
-#   title: "Research Intern"
-#   category: "work"
+  - place: LLM reinforcement learning
+    time: Feb. 2026 – present
+    title: Implied objectives of reward-dependent sampling
+    subtitle: I showed when refilling training batches preserves the underlying objective and developed an adaptive stopping rule that controls how much weight each prompt receives during training.
+    category: work
 
-# - place: "UKP Lab@TU Darmstadt"
-#   time: "Jun. 2021 - "
-#   title: "Research Assistant"
-#   category: "work"
+  - place: Johns Hopkins University
+    time: Aug. 2025 – present
+    title: Ph.D. in Applied Mathematics and Statistics
+    subtitle: Advised by Prof. Yanxun Xu
+    category: school
 
-# - place: "Coleridge Initiative"
-#   time: "Jan. 2021 - May 2021"
-#   title: "Data Scientist"
-  # category: "work"
+  - place: POLAR
+    time: May 2025 – Aug. 2026
+    title: Offline policy learning for dynamic treatment regimes
+    subtitle: I developed a method that penalizes treatment choices when their effects are uncertain. I applied it to fluid and vasopressor decisions in sepsis using MIMIC-III data.
+    category: work
 
-- place: "Johns Hopkins University"
-  time: "Aug. 2025 - Currently"
-  title: "Ph.D. student in Applied Mathematics and Statistics"
-  subtitle: "Supervised by Prof. Yanxun Xu"
-  category: "school"
+  - place: Molecular design
+    time: Aug. – Nov. 2024
+    title: Molecular optimization using reinforcement learning
+    subtitle: I combined graph topology and molecular fingerprints to represent candidate molecules and rewarded changes that improved a target property while preserving similarity to the starting molecule.
+    category: work
 
-- place: "Johns Hopkins University"
-  time: "Aug. 2023 - May. 2025"
-  title: "M.S.E. in Data Science"
-  category: "school"
+  - place: CIPHER
+    time: Feb. 2024 – present
+    title: Spaceflight physiology
+    subtitle: I used variational Bayesian canonical correlation analysis to study how relationships among the ocular, cardiovascular, and skeletal systems change after spaceflight.
+    category: work
 
-# - place: "Claroflex"
-#   time: "Jul. 2015 - Jul. 2017"
-#   title: "Software Engineer"
-#   category: "work"
+  - place: Johns Hopkins University
+    time: Aug. 2023 – May 2025
+    title: M.S.E. in Data Science
+    category: school
 
-- place: "Xi’an Jiaotong-Liverpool University "
-  time: "Sep. 2019 - Jul. 2023"
-  title: "B.S. in Applied Mathematics"
-  category: "school"
+  - place: Xi’an Jiaotong-Liverpool University
+    time: Sept. 2019 – July 2023
+    title: B.Sc. in Applied Mathematics
+    category: school
