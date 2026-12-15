@@ -2,6 +2,7 @@ papers:
   - title: "Which Way Does the Bias Go? Implied Objectives of Reward-Dependent Sampling in RLVR"
     authors: <b>Xiangyu Zhang</b>
     venue:  AAAI27
+    paper_pdf: https://arxiv.org/pdf/2612.14065
     selected: y
 
   - title: "POLAR: A Pessimistic Model-based Policy Learning Algorithm for Dynamic Treatment Regimes"
